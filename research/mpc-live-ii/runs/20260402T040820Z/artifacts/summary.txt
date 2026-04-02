@@ -1,0 +1,14 @@
+Rhino mechanical demo overnight summary
+runs:          9
+crashes:       0
+free_disk_gb:  47.50
+best_score:    100.0
+best_loss:     0.0000
+binary_pass:   8/8
+best_run_id:   20260402T040820Z
+description:   load cap calibration artifact and ordered MPC layers
+objective:     mpc_live_ii_demo_loss_v1
+secondary:     100.0
+live_build:    80.0
+artifact:      10.0
+integration:   10.0

@@ -35,3 +35,14 @@ That means the score measures reference quality, not fake exactness. Without a m
 - generated source pack: `var/mpc-live-ii/source-pack/`
 - iteration reports: `var/mpc-live-ii/iterations/`
 - logs: `var/mpc-live-ii/logs/`
+
+## Winning Run Snapshot
+
+The winning overnight artifact bundle now lives in `runs/20260402T040820Z/`.
+
+That repo-local snapshot includes:
+
+- preview renders in `runs/20260402T040820Z/previews/`
+- exported STL artifacts and Rhino scripts in `runs/20260402T040820Z/artifacts/`
+- the scored harness record in `runs/20260402T040820Z/artifacts/best.json`
+- a local review page at `runs/20260402T040820Z/index.html`

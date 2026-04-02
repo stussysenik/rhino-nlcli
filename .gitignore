@@ -1,0 +1,6 @@
+.DS_Store
+.env.local
+.tools/
+.zig-cache/
+zig-out/
+var/
